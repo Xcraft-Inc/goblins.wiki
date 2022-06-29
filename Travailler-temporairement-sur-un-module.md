@@ -2,7 +2,7 @@ Il arrive qu'il soit nécessaire de travailler temporairement sur un module ne f
 
 Pour ajouter un module, il faut utiliser la commande `work`. Celle-ci va ajouter le module dans le dossier `lib/` puis mettre à jour l'installation dans `node_modules`. Il est ainsi immédiatement possible de travailler après l'exécution de la commande.
 
-## Commencer à bosser 🧑‍🏭 (avec la commande `work`)
+## Commencer à bosser 🧑‍🏭 (commande `work`)
 
 Voici quelques exemples :
 
@@ -19,7 +19,7 @@ npx goblins@latest work Xcraft:goblin-xyz
 
 Le cas `github:` fonctionne avec n'importe quel dépôt sur GitHub, le second cas `Xcraft:` est utile pour travailler sur des modules du framework.
 
-## Finir le travail 👌🏽 (via la commande `krow`)
+## Finir le travail 👌🏽 (commande `krow`)
 
 Une fois que vous avez terminé les modifications du module puis testé, pushé **et** publié celui-ci, il est important de quitter ce mode de travail.
 
