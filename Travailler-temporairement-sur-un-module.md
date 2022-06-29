@@ -21,7 +21,7 @@ Le cas `github:` fonctionne avec n'importe quel dépôt sur GitHub, le second ca
 
 ## Finir le travail 👌🏽 
 
-Une fois que vous avez terminé les modifications du module, testé et pushé / publié celui-ci, il est important de quitter ce mode de travail.
+Une fois que vous avez terminé les modifications du module puis testé, pushé **et** publié celui-ci, il est important de quitter ce mode de travail.
 
 Exemples :
 
