@@ -1,0 +1,1 @@
+Il arrive qu'il soit nécessaire de travailler temporairement sur un module ne faisant pas partie du bundle goblins. Ce cas peut se présenter quand des modifications doivent être apportées au framework et qu'il ets donc justifié de ne pas ajouter ce module définitivement dans le bundle.
