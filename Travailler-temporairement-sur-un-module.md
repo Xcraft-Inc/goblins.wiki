@@ -19,7 +19,7 @@ npx goblins@latest work Xcraft:goblin-xyz
 
 Le cas `github:` fonctionne avec n'importe quel dépôt sur GitHub, le second cas `Xcraft:` est utile pour travailler sur des modules du framework.
 
-## Finir le travail 👌🏽 (commande `krow`)
+## Finir le travail :bird: (commande `krow`)
 
 Une fois que vous avez terminé les modifications du module puis testé, pushé **et** publié celui-ci, il est important de quitter ce mode de travail.
 
