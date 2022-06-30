@@ -1,6 +1,6 @@
 Il arrive qu'il soit nécessaire de travailler temporairement sur un module ne faisant pas partie du bundle goblins. Ce cas peut se présenter quand des modifications doivent être apportées au framework et qu'il est donc justifié de ne pas ajouter ce module définitivement dans le bundle.
 
-Pour ajouter un module, il faut utiliser la commande `work`. Celle-ci va ajouter le module dans le dossier `lib/` puis mettre à jour l'installation dans `node_modules`. Il est ainsi immédiatement possible de travailler après l'exécution de la commande.
+Pour ajouter un module, il faut utiliser la commande `work` depuis le bundle goblins. Celle-ci va ajouter le module dans le dossier `lib/` puis mettre à jour l'installation dans `node_modules`. Il est ainsi immédiatement possible de travailler après l'exécution de la commande.
 
 ## Commencer à bosser 🧑‍🏭 (commande `work`)
 
