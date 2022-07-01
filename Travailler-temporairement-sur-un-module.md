@@ -30,8 +30,4 @@ npx goblins@latest krow xyz
 npx goblins@latest krow goblin-xyz
 ```
 
-Cette commande va enlever le module du dossier `lib/`, restaurer le fichier `package-lock.json` original et remettre à jour `node_modules`. Attention ⚠️, car ce n'est pas terminé. Si vous utilisez simplement votre bundle en l'état, vous allez revenir à l'ancienne version du module `xyz`. En effet, bien que vous avez tout fait juste, il faut encore mettre à jour le `package-lock.json` du bundle afin de profiter de la nouvelle version d'`xyz`.
-
-```
-npm upgrade
-```
+Cette commande va enlever le module du dossier `lib/`, restaurer le fichier `package-lock.json` original et remettre à jour `node_modules`. Le fichier `package-lock.json` devrait alors contenir la nouvelle version du module sur lequel vous avez travaillé.
