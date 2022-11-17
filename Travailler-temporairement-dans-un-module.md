@@ -14,7 +14,7 @@ npx goblins@latest work git@github.com:xyz/xyz.git
 Dans le cas de github, il est possible d'utiliser des raccourcis comme ceux-ci :
 ```
 npx goblins@latest work github:xyz/xyz
-npx goblins@latest work Xcraft:goblin-xyz
+npx goblins@latest work xcraft:goblin-xyz
 ```
 
 Le cas `github:` fonctionne avec n'importe quel dépôt sur GitHub, le second cas `Xcraft:` est utile pour travailler sur des modules du framework.
