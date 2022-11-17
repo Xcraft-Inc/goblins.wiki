@@ -17,7 +17,7 @@ npx goblins@latest work github:xyz/xyz
 npx goblins@latest work xcraft:goblin-xyz
 ```
 
-Le cas `github:` fonctionne avec n'importe quel dépôt sur GitHub, le second cas `Xcraft:` est utile pour travailler sur des modules du framework.
+Le cas `github:` fonctionne avec n'importe quel dépôt sur GitHub, le second cas `xcraft:` est utile pour travailler sur des modules du framework.
 
 ## Finir le travail :bird: (commande `krow`)
 
